@@ -17,3 +17,14 @@ npm run dev
 Create .env with:
 VITE_BACKEND_URL=http://127.0.0.1:8000
 This project integrates web scraping, LLM-based quiz generation, MySQL storage, and a simple UI for viewing generated quizzes and history.
+the requirements.txt 
+fastapi==0.115.0
+uvicorn==0.29.0
+sqlalchemy==2.0.29
+requests==2.31.0
+beautifulsoup4==4.12.3
+langchain-core==0.1.18
+langchain-community==0.0.20
+langchain-google-genai==0.3.0
+python-dotenv==1.0.1
+pymysql==1.1.0
